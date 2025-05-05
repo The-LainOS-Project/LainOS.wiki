@@ -88,4 +88,5 @@ Post installation:
 
 ### Common questions.
 Why switch to xfce for the install?: Only XFCE supports calamares installer.
+
 I don't remember my credentials! what do i do?: log in with liveuser and create a new user.
