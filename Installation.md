@@ -81,10 +81,10 @@ Post installation:
 
 ### 20. Change again the session on the top left corner and select OpenBox.
 > Hyprland is not supported on VM for now, on live should work.
-<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/19.png" alt="screenshot19" width="700"/>
+<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/19.png" alt="screenshot19" width="300"/>
 
 ### 21. Insert your credentials and log in!
-<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/20.png" alt="screenshot20" width="700"/>
+<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/20.png" alt="screenshot20" width="300"/>
 
 ### Common questions.
 Why switch to xfce for the install?: Only XFCE supports calamares installer.
