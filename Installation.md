@@ -52,3 +52,40 @@ Post installation:
 
 ### 11. Calamares should open and you will see the installer, in case it doesn't appear select this icon and search it.
 <img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/10.png" alt="screenshot10" width="700"/>
+
+### 12. Select your language and start the install.
+> if are an advanced user you can skip to 
+<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/11.png" alt="screenshot11" width="700"/>
+
+### 13. Here you need to **Erase disk** and select btrfs.
+<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/12.png" alt="screenshot12" width="700"/>
+
+
+### 14. Here edit your user and select a secure password. (not like mine...)
+<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/13.png" alt="screenshot13" width="700"/>
+
+### 15. LainOS installer should start now!.
+<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/14.png" alt="screenshot14" width="700"/>
+
+### 16. Once is done shut down the VM and let's move some things.
+<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/15.png" alt="screenshot15" width="700"/>
+
+### 17. You need to go to VM settings -> Storage and select the **Controller: IDE**, You need to disable it clicking the red X.
+<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/16.png" alt="screenshot16" width="700"/>
+
+### 18. Start the VM again, should look like this! Press enter and it should enter again on XFCE.
+<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/17.png" alt="screenshot17" width="700"/>
+
+### 19. Exit the session clicking the top right user.
+<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/18.png" alt="screenshot18" width="700"/>
+
+### 20. Change again the session on the top left corner and select OpenBox.
+> Hyprland is not supported on VM for now, on live should work.
+<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/19.png" alt="screenshot19" width="700"/>
+
+### 21. Insert your credentials and log in!
+<img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/20.png" alt="screenshot20" width="700"/>
+
+### Common questions.
+Why switch to xfce for the install?: Only XFCE supports calamares installer.
+I don't remember my credentials! what do i do?: log in with liveuser and create a new user.
