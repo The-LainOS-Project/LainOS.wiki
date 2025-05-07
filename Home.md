@@ -7,6 +7,9 @@ Please report any issues that you find to the [issues](https://github.com/The-La
 # Installation
 If you want to go to the official guide for the installation click [Here!](https://github.com/The-LainOS-Project/LainOS/wiki/Installation)
 
+# After installation
+Things to do after the first install [Here!](https://github.com/The-LainOS-Project/LainOS/wiki/After-Install)
+
 # OS Details
 You can get all the details of the operating system [Here!](https://github.com/The-LainOS-Project/LainOS/wiki/OS-Details)
 
