@@ -18,7 +18,11 @@ Post installation:
 
 - To get the LazyVim dashboard plugin custom rainbow ASCII art, execute the following command:
 
-- chmod 755 /home/USERNAME/.config/LazyVim/lua/plugins/script.sh
+- `chmod 755 /home/USERNAME/.config/LazyVim/lua/plugins/script.sh`
+
+- to activate your firewall, use `sudo systemctl start ufw`
+
+- to have your firewall up on each boot, use `sudo systmctl enable ufw` 
 
 
 
