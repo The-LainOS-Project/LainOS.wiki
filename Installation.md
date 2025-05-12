@@ -8,7 +8,7 @@
 
    4. Boot the system using your USB/DVD, once you are on the user log in select Openbox on the top left button (Calamares only works in Openbox), login with ```user:liveuser and password: ``` (no password) to enter the Openbox live installation environment.
 
-Post installation:
+Post installation: (These commands are soon to be automated by the LainOS installer)
 
 - use `sudo pacman -Sy` to update package databases, followed by `sudo pacman -Syu` to update the system.
 
