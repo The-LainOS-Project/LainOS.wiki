@@ -6,7 +6,7 @@
 
    3. Check your BIOS, UEFI must be ON and Secure Boot OFF.
 
-   4. Boot the system using your USB/DVD, once you are on the user log in select Xfce on the top left button (Calamares only works in Xfce), login with ```user:liveuser and password: ``` (no password) to enter the Xfce live installation environment.
+   4. Boot the system using your USB/DVD, once you are on the user log in select Openbox on the top left button (Calamares only works in Openbox), login with ```user:liveuser and password: ``` (no password) to enter the Openbox live installation environment.
 
 Post installation:
 
@@ -15,6 +15,12 @@ Post installation:
 - use `chsh -s $(which zsh)` to get the custom shell prompt theme,(reboot for changes to take effect).
 
 - and use `nano` open LazyVim, then Shift+U to update LazyVim once you are in ZSH.
+
+- To get the LazyVim dashboard plugin custom rainbow ASCII art, execute the following command:
+
+- chmod 755 /home/USERNAME/.config/LazyVim/lua/plugins/script.sh
+
+
 
 ## Installation - Virtual Machine (Virtual Box)
 
