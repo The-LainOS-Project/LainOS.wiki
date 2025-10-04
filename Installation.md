@@ -8,22 +8,9 @@
 
    4. Boot the system using your USB/DVD, once you are on the user log in select Openbox on the top left button (Calamares only works in Openbox), login with ```user:liveuser and password: ``` (no password) to enter the Openbox live installation environment.
 
-Post installation: (These commands are soon to be automated by the LainOS installer)
+Post installation: 
 
-- use `sudo pacman -Sy` to update package databases, followed by `sudo pacman -Syu` to update the system.
-
-- use `chsh -s $(which zsh)` to get the custom shell prompt theme,(reboot for changes to take effect).
-
-- and use `nano` open LazyVim, then Shift+U to update LazyVim once you are in ZSH.
-
-- To get the LazyVim dashboard plugin custom rainbow ASCII art, execute the following command:
-
-- `chmod 755 /home/USERNAME/.config/LazyVim/lua/plugins/script.sh`
-
-- to activate your firewall, use `sudo systemctl start ufw`
-
-- to have your firewall up on each boot, use `sudo systmctl enable ufw` 
-
+-Issue the command 'sudo pcaman -Syyu' in the terminal to update the databases and system(and sudo pacman -Syu to update every time thereafter) and issue `nano` to activate LazyVim, followed by Shift+U to update LazyVim.
 
 
 ## Installation - Virtual Machine (Virtual Box)
