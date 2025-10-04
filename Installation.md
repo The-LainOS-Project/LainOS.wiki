@@ -1,21 +1,21 @@
 ## Installation - Live system
 
-   1. Download LainOS ISO from [releases](https://github.com/The-LainOS-Project/LainOS/releases)
+   1. Download LainOS ISO from [releases](https://gitlab.com/lainos/lainOS/-/releases)
 
    2. Burn the .iso to USB/DVD with a tool like rufus.
 
    3. Check your BIOS, UEFI must be ON and Secure Boot OFF.
 
-   4. Boot the system using your USB/DVD, once you are on the user log in select Openbox on the top left button (Calamares only works in Openbox), login with ```user:liveuser and password: ``` (no password) to enter the Openbox live installation environment.
+   4. Boot the system using your USB/DVD, once you are on the user log in select Openbox on the top left button (Calamares only works in Openbox), login with ```user:liveuser and password: ``` (no password) to enter the Openbox live installation environment. You do not need an internet connection.
 
 Post installation: 
 
--Issue the command 'sudo pcaman -Syyu' in the terminal to update the databases and system(and sudo pacman -Syu to update every time thereafter) and issue `nano` to activate LazyVim, followed by Shift+U to update LazyVim.
+-Issue the command 'sudo pcaman -Syyu' in the terminal to update the package databases and system(and sudo pacman -Syu to update every time thereafter), then issue `nano` to activate LazyVim, followed by Shift+U to update LazyVim.
 
 
 ## Installation - Virtual Machine (Virtual Box)
 
-### 1. Download LainOS ISO from [releases](https://github.com/The-LainOS-Project/LainOS/releases).
+### 1. Download LainOS ISO from [releases](https://gitlab.com/lainos/lainOS/-/releases).
 
 ### 2. Create a New machine.
 <img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/1.png" alt="screenshot1" width="700"/>
