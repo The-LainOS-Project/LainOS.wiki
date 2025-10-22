@@ -10,7 +10,7 @@
 
 Post installation: 
 
--Issue the command 'sudo pcaman -Syyu' in the terminal to update the package databases and system(and sudo pacman -Syu to update every time thereafter), then issue `nano` to activate LazyVim, let it update, followed by Shift+U to force update LazyVim.
+-Issue the command `sudo pacman -Syyu` in the terminal to update the package databases and system(and `sudo pacman -Syu` to update every time thereafter), then issue `nano` to activate LazyVim, let it update, followed by Shift+U to force update LazyVim.
 
 
 ## Installation - Virtual Machine (Virtual Box)
