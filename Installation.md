@@ -2,15 +2,15 @@
 
    1. Download LainOS ISO from [releases](https://gitlab.com/lainos/lainOS/-/releases)
 
-   2. Burn the .iso to USB/DVD with a tool like rufus.
+   2. Burn the .iso to USB/DVD with a tool like Balena Etcher.
 
-   3. Check your BIOS, UEFI must be ON and Secure Boot OFF.
+   3. Check your BIOS, UEFI must be ON and Secure Boot OFF(Libreboot and Coreboot compatible also).
 
    4. Boot the system using your USB/DVD, once you are on the user log in select Openbox on the top left button (Calamares only works in Openbox), login with ```user:liveuser and password: ``` (no password) to enter the Openbox live installation environment. You do not need an internet connection.
 
 Post installation: 
 
--Issue the command 'sudo pcaman -Syyu' in the terminal to update the package databases and system(and sudo pacman -Syu to update every time thereafter), then issue `nano` to activate LazyVim, followed by Shift+U to update LazyVim.
+-Issue the command 'sudo pcaman -Syyu' in the terminal to update the package databases and system(and sudo pacman -Syu to update every time thereafter), then issue `nano` to activate LazyVim, let it update, followed by Shift+U to force update LazyVim.
 
 
 ## Installation - Virtual Machine (Virtual Box)
@@ -84,6 +84,6 @@ Post installation:
 <img src="https://github.com/The-LainOS-Project/.github/blob/main/images/Install/20.png" alt="screenshot20" width="300"/>
 
 ### Common questions.
-Why switch to xfce for the install?: Only XFCE supports calamares installer.
+Why switch to openbox for the install?: Hyprland does not support calamares installer.
 
 I don't remember my credentials! what do i do?: log in with liveuser and create a new user.
