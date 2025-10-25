@@ -6,7 +6,7 @@
 
    3. Check your BIOS, UEFI must be ON and Secure Boot OFF(Libreboot and Coreboot compatible also).
 
-   4. Boot the system using your USB/DVD, once you are on the user log in select Openbox on the top left button (Calamares only works in Openbox), login with ```user:liveuser and password: ``` (no password) to enter the Openbox live installation environment. You DO need an internet connection. Either use an ethernet cable or use wifi and restart the installer by right clicking, and selecting System>Install System.
+   4. Boot the system using your USB/DVD. Once you are at the user login, select Openbox from the upper left corner menu (Calamares only works in Openbox). Login with ```user:liveuser and password: ``` (no password) to enter the Openbox live installation environment. You DO need an internet connection. Either use an ethernet cable or use wifi and restart the installer by right clicking, and selecting System>Install System.
 
 Post installation: 
 
