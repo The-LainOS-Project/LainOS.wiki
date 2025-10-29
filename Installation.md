@@ -4,7 +4,7 @@
 
    2. Burn the .iso to USB/DVD with a tool like Balena Etcher.
 
-   3. Check your BIOS, UEFI must be ON and Secure Boot OFF(Libreboot and Coreboot compatible also).
+   3. Check your BIOS, UEFI must be ON and Secure Boot OFF(I'm told that secure boot, doesn't need to be turned off, Libreboot and Coreboot compatible also).
 
    4. Boot the system using your USB/DVD. Once you are at the user login, select Openbox from the upper left corner menu (Calamares only works in Openbox). Login with ```user:liveuser and password: ``` (no password) to enter the Openbox live installation environment. You DO need an internet connection. Either use an ethernet cable or use wifi and restart the installer by right clicking, and selecting System>Install System.
 
