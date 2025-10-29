@@ -13,7 +13,7 @@ Post installation:
 -Issue the command `sudo pacman -Syyu` in the terminal to update the package databases and system(and `sudo pacman -Syu` to update every time thereafter), then issue `nano` to activate LazyVim, let it update, followed by Shift+U to force update LazyVim.
 
 
-## Installation - Virtual Machine (Virtual Box)
+## Installation - Virtual Machine (Virtual Box) NOT Recommended: Write the system to a USB for test drives
 
 ### 1. Download LainOS ISO from [releases](https://gitlab.com/lainos/lainOS/-/releases).
 
