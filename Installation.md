@@ -2,7 +2,7 @@
 
    1. Download LainOS ISO from [releases](https://gitlab.com/lainos/lainOS/-/releases)
 
-   2. Burn the .iso to USB/DVD with a tool like Balena Etcher.
+   2. Burn the .iso to USB/DVD with a tool like Balena Etcher.(Rufus may cause issues, either balena etcher or the `d`d command are recommended.)
 
    3. Check your BIOS, UEFI must be ON and Secure Boot OFF(I'm told that secure boot, doesn't need to be turned off, Libreboot and Coreboot compatible also).
 
